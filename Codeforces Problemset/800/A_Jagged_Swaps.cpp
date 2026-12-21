@@ -27,7 +27,6 @@ int main() {
             cout<<"YES"<<"\n";
         }
 
-        // ik its wrong bitch
 
 
     }

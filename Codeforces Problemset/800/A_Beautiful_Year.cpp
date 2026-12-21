@@ -10,11 +10,11 @@ int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int nigs;
-    cin>>nigs;
+    int year;
+    cin>>year;
 
 
-    int c = nigs+1;
+    int c = year+1;
     
     while(true){
         if(get_digit((c), 0)!= get_digit((c), 1) && get_digit((c), 0)!= get_digit((c), 2) && get_digit((c), 0)!= get_digit((c), 3) && get_digit((c), 1)!= get_digit((c), 2) && get_digit((c), 1)!= get_digit((c), 3) && get_digit((c), 2)!= get_digit((c), 3)){
