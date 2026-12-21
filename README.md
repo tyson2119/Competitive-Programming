@@ -1,4 +1,4 @@
-# CP & DSA Solutions
+# Competitive Programming
 
 I'm Nikhil Sai Pullela. These are my solutions to competitive programming and DSA problems, all in C++. Most of them are from Codeforces.
 
