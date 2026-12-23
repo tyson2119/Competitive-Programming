@@ -6,9 +6,6 @@ I'm Nikhil Sai Pullela. These are my solutions to competitive programming and DS
 
 | Folder | Contents |
 |---|---|
-| [800](Codeforces%20Problemset/800) | Codeforces problems rated 800 |
-| [900](Codeforces%20Problemset/900) | Codeforces problems rated 900 |
-| [1000](Codeforces%20Problemset/1000) | Codeforces problems rated 1000 |
-| [Other Problems](Codeforces%20Problemset/Other%20Problems) | Unrated and group problems |
-| [CF-Round-1142](Codeforces%20Contests/CF-Round-1142) | Codeforces Round 1142 (Div. 3) |
-| [Starters-270](CodeChef%20Contests/Starters-270) | CodeChef Starters 270 |
+| [Codeforces Problemset](Codeforces%20Problemset) | Codeforces practice problems, sorted by rating |
+| [Codeforces Contests](Codeforces%20Contests) | Codeforces contest problems, one folder per round |
+| [CodeChef Contests](CodeChef%20Contests) | CodeChef contest problems, one folder per contest |
