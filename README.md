@@ -6,6 +6,6 @@ I'm Nikhil Sai Pullela. These are my solutions to competitive programming and DS
 
 | Folder | Contents |
 |---|---|
-| [Codeforces Problemset](Codeforces%20Problemset) | Codeforces practice problems, sorted by rating |
-| [Codeforces Contests](Codeforces%20Contests) | Codeforces contest problems, one folder per round |
-| [CodeChef Contests](CodeChef%20Contests) | CodeChef contest problems, one folder per contest |
+| [Codeforces Problemset](Codeforces%20Problemset) | Codeforces practice problems |
+| [Codeforces Contests](Codeforces%20Contests) | Codeforces contest problems |
+| [CodeChef Contests](CodeChef%20Contests) | CodeChef contest problems |
